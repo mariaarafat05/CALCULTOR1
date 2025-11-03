@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: cursive;
+}
+body {
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(242, 242, 252);
+}
+main .calcultor {
+    box-shadow: 4px 4px 10px rgb(0 , 0 , 0 , 0.1);
+    border-radius: 15px;
+    height: 60vh;
+    width: 300px;
+    background-color: white;
+}
+.display {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 40px;
+}
+main .calcultor .display input {
+    border-style: hidden;
+    width: 95%;
+    padding: 10px;
+    border-radius: 10px;
+    color: rgb(250, 250, 250);
+    text-align: right;
+    background: #f5d4ff;
+    border-style: hidden;
+}
+main .buttons {
+    display: grid;
+    grid-template-columns: repeat(4 , 1fr);
+    gap: 10px;
+    position: relative;
+    top: 70px;
+    left: 10px;
+
+}
+main .calcultor .buttons button {
+    border-radius: 50px;
+    width: 50px;
+    height: 40px;
+    font-weight: 550;
+    color: rgb(88, 87, 90);
+    border-style: hidden;
+    box-shadow: 4px 4px 10px rgb(0 , 0 , 0 , 0.1);
+    background-color: rgb(253, 253, 253);
+    cursor: pointer;
+}
+main .calcultor .buttons button:hover {
+    background-color: rgb(236, 196, 247);
+    transform: scale(1.05);
+}
+main .calcultor .buttons .result {
+    grid-column: span 2;
+    width: 120px;
+    border-radius: 30px;
+    background: rgb(212, 167, 223);
+    color: rgb(0, 0, 0);
+}
